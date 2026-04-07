@@ -1,0 +1,34 @@
+{
+    "nom_ecole": "Mon Établissement",
+    "etudiants": [
+        {
+            "nom": "lbaidaoui",
+            "prenom": "abdelouahhab",
+            "cne": "UD1234",
+            "email": "abdelouahhablbaidaoui03@gmail.com",
+            "classe": "devellepement digital",
+            "code_groupe": "101",
+            "notes": [],
+            "absences": [
+                "Date: 27/02/2026 (Justifiée)"
+            ]
+        },
+        {
+            "nom": "elghandor",
+            "prenom": "anwar",
+            "cne": "M130096519",
+            "email": "",
+            "classe": "scientifique",
+            "code_groupe": "102",
+            "notes": [
+                {
+                    "matiere": "pyhsique",
+                    "valeur": 18.45,
+                    "type": "Exam"
+                }
+            ],
+            "absences": []
+        }
+    ],
+    "personnel": []
+}
